@@ -1,0 +1,506 @@
+# Full-run local evaluation
+
+PASS: 498 | FLAG: 2 | FAIL: 0
+
+PASS means the implemented checks passed. Semantic completeness and media understanding are only partially covered. No official score was obtained.
+
+- case_36 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2372, delivery_2373.
+- case_37 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1314, delivery_1315, delivery_1316.
+- case_38 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_814, delivery_815, delivery_816.
+- case_41 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_543, delivery_544, delivery_545, ab-test_41.
+- case_43 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_820, delivery_821.
+- case_44 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2374, delivery_2375.
+- case_46 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1963, delivery_1960, delivery_1961, delivery_1962.
+- case_47 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_599, delivery_600, delivery_601, ab-test_47.
+- case_48 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_593, delivery_594, delivery_595, ab-test_48.
+- case_49 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1335, delivery_1336, delivery_1337, delivery_1338.
+- case_50 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_750, delivery_752, delivery_751.
+- case_52 **FLAG**. ab-test_52 assignment dependence requires a subject-level audit. Trace sources: delivery_621, delivery_622, delivery_624, delivery_623, ab-test_52.
+- case_54 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_825, delivery_826, delivery_827.
+- case_55 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_828, delivery_829, delivery_830.
+- case_57 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1967, delivery_1964, delivery_1965, delivery_1966.
+- case_58 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_697, delivery_698, delivery_699, delivery_700, ab-test_58.
+- case_59 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_831, delivery_832, delivery_833.
+- case_60 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_834, delivery_835, delivery_836.
+- case_61 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1968, delivery_1969, delivery_1970.
+- case_62 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1345, delivery_1346.
+- case_63 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_837, delivery_838, delivery_839.
+- case_64 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1971, delivery_1972, delivery_1973.
+- case_65 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_840, delivery_841, delivery_842.
+- case_67 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_843, delivery_844, delivery_845.
+- case_68 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1974, delivery_1975, delivery_1976, delivery_738, delivery_739, delivery_1977, delivery_2225.
+- case_70 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_846, delivery_847.
+- case_71 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1978, delivery_1979, delivery_1980, ab-test_71.
+- case_72 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1981, delivery_1982, delivery_1983, delivery_734, delivery_735, delivery_736, delivery_737, delivery_1984, delivery_2187.
+- case_73 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1988, delivery_1985, delivery_1986, delivery_1987.
+- case_74 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_848, delivery_849.
+- case_75 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1989, delivery_1990, delivery_1991.
+- case_76 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_850, delivery_851, delivery_852.
+- case_77 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_584, delivery_585, delivery_586, ab-test_77.
+- case_78 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1992, delivery_1993, delivery_1994, ab-test_78.
+- case_80 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_666, delivery_667, delivery_668, ab-test_80.
+- case_81 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_853, delivery_854.
+- case_82 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2376, delivery_2377.
+- case_83 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_855, delivery_856, delivery_857.
+- case_85 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_654, delivery_655, delivery_656, ab-test_85.
+- case_86 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1995, delivery_1996, delivery_1997, ab-test_86.
+- case_87 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_861, delivery_862.
+- case_88 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_753, delivery_755, delivery_754.
+- case_89 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_564, delivery_565, delivery_566, ab-test_89.
+- case_90 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1358, delivery_1359, delivery_1360, delivery_1361, delivery_1362, delivery_1363.
+- case_91 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_789, delivery_791, delivery_790.
+- case_93 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1998, delivery_1999, delivery_2000, ab-test_93.
+- case_94 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1370, delivery_1371, delivery_1372, delivery_1373.
+- case_99 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2004, delivery_2001, delivery_2002, delivery_2003.
+- case_100 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2378, delivery_2380, delivery_2379.
+- case_101 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2005, delivery_2006, delivery_2007.
+- case_102 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_863, delivery_864.
+- case_103 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2008, delivery_2009, delivery_2010.
+- case_106 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2011, delivery_2012, delivery_2013, delivery_746, delivery_747, delivery_748, delivery_749, delivery_2014, delivery_2203.
+- case_107 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_573, delivery_574, delivery_575, delivery_576, ab-test_107.
+- case_109 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_871, delivery_872, delivery_873.
+- case_111 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_877, delivery_878, delivery_879.
+- case_112 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_640, delivery_641, delivery_642, ab-test_112.
+- case_113 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_786, delivery_788, delivery_787.
+- case_114 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_880, delivery_881.
+- case_115 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1391, delivery_1392.
+- case_116 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_882, delivery_883, delivery_884.
+- case_117 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1393, delivery_1394, delivery_1395, delivery_1396, delivery_1397, delivery_1398.
+- case_118 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_885, delivery_886.
+- case_119 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_887, delivery_888, delivery_889.
+- case_121 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_798, delivery_800, delivery_799.
+- case_122 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_807, delivery_809, delivery_808.
+- case_123 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_660, delivery_661, delivery_662, ab-test_123.
+- case_124 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_893, delivery_894, delivery_895.
+- case_126 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2015, delivery_2016, delivery_2017, ab-test_126.
+- case_127 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2018, delivery_2019, delivery_2020, ab-test_127.
+- case_128 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_532, delivery_533, delivery_534, ab-test_128.
+- case_129 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_896, delivery_897.
+- case_131 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2021, delivery_2022, delivery_2023, delivery_722, delivery_723, delivery_2024, delivery_2290.
+- case_132 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2025, delivery_2026, delivery_2027.
+- case_133 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2031, delivery_2028, delivery_2029, delivery_2030.
+- case_134 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_546, delivery_547, delivery_548, ab-test_134.
+- case_135 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_898, delivery_899, delivery_900.
+- case_138 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_762, delivery_764, delivery_763.
+- case_139 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_901, delivery_902.
+- case_140 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2035, delivery_2032, delivery_2033, delivery_2034.
+- case_141 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_903, delivery_904, delivery_905.
+- case_142 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2039, delivery_2036, delivery_2037, delivery_2038.
+- case_143 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2381, delivery_2382.
+- case_145 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_906, delivery_907, delivery_908.
+- case_147 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_909, delivery_910, delivery_911.
+- case_148 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1412, delivery_1413.
+- case_149 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_912, delivery_913.
+- case_150 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1414, delivery_1415, delivery_1416.
+- case_151 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_914, delivery_915, delivery_916.
+- case_152 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2043, delivery_2040, delivery_2041, delivery_2042.
+- case_153 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_783, delivery_785, delivery_784.
+- case_155 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_920, delivery_921, delivery_922.
+- case_156 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1417, delivery_1418, delivery_1419.
+- case_157 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2044, delivery_2045, delivery_2046.
+- case_158 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2383, delivery_2384.
+- case_160 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2047, delivery_2048, delivery_2049, delivery_726, delivery_727, delivery_2050, delivery_2096.
+- case_161 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_647, delivery_648, delivery_649, delivery_650, ab-test_161.
+- case_162 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2051, delivery_2052, delivery_2053.
+- case_164 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_923, delivery_924, delivery_925.
+- case_165 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2385, delivery_2386.
+- case_166 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_669, delivery_670, delivery_671, ab-test_166.
+- case_168 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_929, delivery_930, delivery_931.
+- case_169 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1428, delivery_1429, delivery_1430, delivery_1431, delivery_1432, delivery_1433.
+- case_170 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2054, delivery_2055, delivery_2056, delivery_742, delivery_743, delivery_744, delivery_745, delivery_2057, delivery_2159.
+- case_171 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2058, delivery_2059, delivery_2060.
+- case_172 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_932, delivery_933, delivery_934.
+- case_173 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1434, delivery_1435, delivery_1436, delivery_1437, delivery_1438, delivery_1439.
+- case_175 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1446, delivery_1447, delivery_1448, delivery_1449, delivery_1450, delivery_1451.
+- case_176 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2061, delivery_2062, delivery_2063, delivery_728, delivery_729, delivery_2064, delivery_2143.
+- case_177 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_935, delivery_936.
+- case_178 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1452, delivery_1453, delivery_1454, delivery_1455, delivery_1456, delivery_1457.
+- case_179 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_937, delivery_938, delivery_939.
+- case_180 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_940, delivery_941, delivery_942.
+- case_182 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_780, delivery_782, delivery_781.
+- case_183 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1461, delivery_1462, delivery_1463, delivery_1464, delivery_1465, delivery_1466.
+- case_184 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_628, delivery_629, delivery_630, ab-test_184.
+- case_188 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2065, delivery_2066, delivery_2067.
+- case_189 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_946, delivery_947, delivery_948.
+- case_190 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2071, delivery_2068, delivery_2069, delivery_2070, delivery_740, delivery_741.
+- case_191 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1472, delivery_1473.
+- case_192 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2072, delivery_2073, delivery_2074, ab-test_192.
+- case_193 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2078, delivery_2075, delivery_2076, delivery_2077, delivery_740, delivery_741.
+- case_195 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2387, delivery_2389, delivery_2388.
+- case_196 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_631, delivery_632, delivery_633, ab-test_196.
+- case_197 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_949, delivery_950, delivery_951.
+- case_198 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2082, delivery_2079, delivery_2080, delivery_2081.
+- case_199 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_952, delivery_953, delivery_954.
+- case_200 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_634, delivery_635, delivery_636, ab-test_200.
+- case_201 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1476, delivery_1477, delivery_1478.
+- case_202 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_955, delivery_956, delivery_957.
+- case_205 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2390, delivery_2392, delivery_2391.
+- case_207 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2393, delivery_2394.
+- case_208 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1484, delivery_1485, delivery_1486, delivery_1487, delivery_1488, delivery_1489.
+- case_209 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_961, delivery_962, delivery_963.
+- case_210 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_964, delivery_965, delivery_966.
+- case_211 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1490, delivery_1491, delivery_1492, delivery_1493, delivery_1494, delivery_1495.
+- case_212 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1496, delivery_1497, delivery_1498.
+- case_213 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1499, delivery_1500, delivery_1501, delivery_1502, delivery_1503, delivery_1504.
+- case_214 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1505, delivery_1506, delivery_1507, delivery_1508, delivery_1509, delivery_1510.
+- case_215 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1511, delivery_1512, delivery_1513, delivery_1514, delivery_1515, delivery_1516.
+- case_216 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2083, delivery_2084, delivery_2085, ab-test_216.
+- case_217 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2089, delivery_2086, delivery_2087, delivery_2088.
+- case_218 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_967, delivery_968, delivery_969.
+- case_219 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_539, delivery_540, delivery_542, delivery_541, ab-test_219.
+- case_221 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2395, delivery_2396.
+- case_222 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_590, delivery_591, delivery_592, ab-test_222.
+- case_224 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2397, delivery_2399, delivery_2398.
+- case_225 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_970, delivery_971.
+- case_226 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_972, delivery_973, delivery_974.
+- case_227 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_975, delivery_976.
+- case_228 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2090, delivery_2091, delivery_2092, ab-test_228.
+- case_229 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2093, delivery_2094, delivery_2095, delivery_726, delivery_727, delivery_2050, delivery_2096.
+- case_231 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_980, delivery_981, delivery_982.
+- case_232 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_983, delivery_984, delivery_985.
+- case_233 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_771, delivery_773, delivery_772.
+- case_234 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1522, delivery_1523, delivery_1524, delivery_1525, delivery_1526, delivery_1527.
+- case_235 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_986, delivery_987, delivery_988.
+- case_236 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2097, delivery_2098, delivery_2099.
+- case_237 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2100, delivery_2101, delivery_2102.
+- case_238 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_989, delivery_990.
+- case_240 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2106, delivery_2103, delivery_2104, delivery_2105.
+- case_241 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2107, delivery_2108, delivery_2109, ab-test_241.
+- case_242 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2110, delivery_2111, delivery_2112.
+- case_243 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_994, delivery_995, delivery_996.
+- case_244 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_552, delivery_553, delivery_554, ab-test_244.
+- case_245 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_997, delivery_998, delivery_999.
+- case_246 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2113, delivery_2114, delivery_2115, ab-test_246.
+- case_247 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1000, delivery_1001, delivery_1002.
+- case_249 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1531, delivery_1532, delivery_1533, delivery_1534, delivery_1535, delivery_1536, ab-test_249.
+- case_250 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_596, delivery_597, delivery_598, ab-test_250.
+- case_251 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_687, delivery_688, delivery_689, ab-test_251.
+- case_253 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1003, delivery_1004.
+- case_254 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1005, delivery_1006.
+- case_255 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1539, delivery_1540, delivery_1541, delivery_1542, delivery_1543, delivery_1544.
+- case_256 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1545, delivery_1546, delivery_1547.
+- case_257 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2116, delivery_2117, delivery_2118.
+- case_258 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1548, delivery_1549, delivery_1550.
+- case_260 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1010, delivery_1011, delivery_1012.
+- case_261 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1551, delivery_1552, delivery_1553.
+- case_263 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1013, delivery_1014, delivery_1015.
+- case_264 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2400, delivery_2401.
+- case_265 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1557, delivery_1558, delivery_1559.
+- case_266 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1560, delivery_1561, delivery_1562.
+- case_267 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2119, delivery_2120, delivery_2121.
+- case_268 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2122, delivery_2123, delivery_2124, ab-test_268.
+- case_270 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1563, delivery_1564, delivery_1565, delivery_1566, delivery_1567, delivery_1568.
+- case_272 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1019, delivery_1020, delivery_1021.
+- case_273 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2128, delivery_2125, delivery_2126, delivery_2127.
+- case_274 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2132, delivery_2129, delivery_2130, delivery_2131.
+- case_275 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_719, delivery_720, delivery_721, delivery_730, delivery_731, delivery_732, delivery_733, delivery_2211.
+- case_276 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2133, delivery_2134, delivery_2135.
+- case_277 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2139, delivery_2136, delivery_2137, delivery_2138.
+- case_281 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1028, delivery_1029, delivery_1030.
+- case_282 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1031, delivery_1032, delivery_1033.
+- case_283 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2140, delivery_2141, delivery_2142, delivery_728, delivery_729, delivery_2064, delivery_2143.
+- case_285 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2147, delivery_2144, delivery_2145, delivery_2146.
+- case_287 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2151, delivery_2148, delivery_2149, delivery_2150.
+- case_288 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2155, delivery_2152, delivery_2153, delivery_2154.
+- case_289 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1576, delivery_1577, delivery_1578, delivery_1579, delivery_1580, delivery_1581.
+- case_290 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1582, delivery_1583.
+- case_291 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1037, delivery_1038, delivery_1039.
+- case_293 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_756, delivery_758, delivery_757.
+- case_294 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_558, delivery_559, delivery_560, ab-test_294.
+- case_295 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1586, delivery_1587, delivery_1588, delivery_1589, delivery_1590, delivery_1591.
+- case_296 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2402, delivery_2403.
+- case_297 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1592, delivery_1593, delivery_1594, delivery_1595, delivery_1596, delivery_1597.
+- case_298 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1040, delivery_1041.
+- case_299 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1042, delivery_1043, delivery_1044.
+- case_300 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2156, delivery_2157, delivery_2158, delivery_742, delivery_743, delivery_744, delivery_745, delivery_2057, delivery_2159.
+- case_302 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_678, delivery_679, delivery_680, ab-test_302.
+- case_303 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2160, delivery_2161, delivery_2162.
+- case_304 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2163, delivery_2164, delivery_2165.
+- case_305 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2166, delivery_2167, delivery_2168, ab-test_305.
+- case_306 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2172, delivery_2169, delivery_2170, delivery_2171.
+- case_307 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1045, delivery_1046, delivery_1047.
+- case_308 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1048, delivery_1049, delivery_1050.
+- case_309 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1051, delivery_1052, delivery_1053.
+- case_311 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1054, delivery_1055.
+- case_312 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1602, delivery_1603.
+- case_313 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2404, delivery_2406, delivery_2405.
+- case_314 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2176, delivery_2173, delivery_2174, delivery_2175.
+- case_315 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1056, delivery_1057.
+- case_316 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1604, delivery_1605, delivery_1606, delivery_1607.
+- case_317 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_555, delivery_556, delivery_557, ab-test_317.
+- case_318 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_567, delivery_568, delivery_569, ab-test_318.
+- case_319 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2407, delivery_2409, delivery_2408.
+- case_320 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2410, delivery_2412, delivery_2411.
+- case_322 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1058, delivery_1059, delivery_1060.
+- case_323 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1061, delivery_1062, delivery_1063.
+- case_325 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2180, delivery_2177, delivery_2178, delivery_2179.
+- case_326 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2181, delivery_2182, delivery_2183.
+- case_327 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1064, delivery_1065.
+- case_328 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2413, delivery_2415, delivery_2414.
+- case_329 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1066, delivery_1067, delivery_1068.
+- case_330 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1613, delivery_1614, delivery_1615.
+- case_331 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2184, delivery_2185, delivery_2186, delivery_734, delivery_735, delivery_736, delivery_737, delivery_1984, delivery_2187.
+- case_332 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2416, delivery_2417.
+- case_333 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2418, delivery_2419.
+- case_334 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1616, delivery_1617, delivery_1618.
+- case_335 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1619, delivery_1620.
+- case_336 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2191, delivery_2188, delivery_2189, delivery_2190.
+- case_337 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_549, delivery_550, delivery_551, ab-test_337.
+- case_339 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1072, delivery_1073, delivery_1074.
+- case_340 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1621, delivery_1622, delivery_1623, delivery_1624, delivery_1625, delivery_1626.
+- case_342 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1630, delivery_1631, delivery_1632, delivery_1633, delivery_1634, delivery_1635.
+- case_343 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1075, delivery_1076, delivery_1077.
+- case_346 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1081, delivery_1082, delivery_1083.
+- case_347 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_570, delivery_571, delivery_572, ab-test_347.
+- case_348 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1084, delivery_1085.
+- case_349 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1086, delivery_1087, delivery_1088.
+- case_350 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2195, delivery_2192, delivery_2193, delivery_2194.
+- case_351 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1639, delivery_1640, delivery_1641, delivery_1642, delivery_1643, delivery_1644.
+- case_352 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_768, delivery_770, delivery_769.
+- case_353 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1645, delivery_1646, delivery_1647.
+- case_354 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2199, delivery_2196, delivery_2197, delivery_2198.
+- case_355 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_707, delivery_708, delivery_709, delivery_710, ab-test_355.
+- case_358 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1089, delivery_1090, delivery_1091.
+- case_359 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2200, delivery_2201, delivery_2202, delivery_746, delivery_747, delivery_748, delivery_749, delivery_2014, delivery_2203.
+- case_360 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1092, delivery_1093, delivery_1094.
+- case_361 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1095, delivery_1096, delivery_1097.
+- case_362 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1656, delivery_1657, delivery_1658, delivery_1659, delivery_1660, delivery_1661.
+- case_364 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2207, delivery_2204, delivery_2205, delivery_2206.
+- case_365 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1662, delivery_1663.
+- case_366 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1101, delivery_1102, delivery_1103.
+- case_367 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1664, delivery_1665.
+- case_370 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1668, delivery_1669.
+- case_371 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2208, delivery_2209, delivery_2210, delivery_730, delivery_731, delivery_732, delivery_733, delivery_2211.
+- case_372 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1670, delivery_1671, delivery_1672, delivery_1673, delivery_1674, delivery_1675.
+- case_374 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_777, delivery_779, delivery_778.
+- case_375 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2420, delivery_2421.
+- case_376 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2212, delivery_2213, delivery_2214, ab-test_376.
+- case_377 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2215, delivery_2216, delivery_2217, delivery_724, delivery_725, delivery_2218, delivery_2348.
+- case_378 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_657, delivery_658, delivery_659, ab-test_378.
+- case_379 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2219, delivery_2220, delivery_2221, ab-test_379.
+- case_380 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1107, delivery_1108, delivery_1109.
+- case_382 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1113, delivery_1114, delivery_1115.
+- case_383 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2422, delivery_2423.
+- case_384 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2222, delivery_2223, delivery_2224, delivery_738, delivery_739, delivery_1977, delivery_2225.
+- case_385 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1679, delivery_1680.
+- case_386 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2424, delivery_2425.
+- case_387 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1681, delivery_1682, delivery_1683, delivery_1684, delivery_1685, delivery_1686.
+- case_388 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2226, delivery_2227, delivery_2228, ab-test_388.
+- case_389 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1116, delivery_1117, delivery_1118.
+- case_390 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1119, delivery_1120.
+- case_391 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2229, delivery_2230, delivery_2231, ab-test_391.
+- case_392 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2426, delivery_2427.
+- case_393 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_526, delivery_527, delivery_528, ab-test_393.
+- case_394 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1687, delivery_1688, delivery_1689, delivery_1690, delivery_1691, delivery_1692, ab-test_394.
+- case_395 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1121, delivery_1122, delivery_1123.
+- case_396 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1693, delivery_1694, delivery_1695.
+- case_397 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2232, delivery_2233, delivery_2234, ab-test_397.
+- case_398 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1696, delivery_1697.
+- case_399 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_684, delivery_685, delivery_686, ab-test_399.
+- case_400 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1698, delivery_1699.
+- case_401 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2428, delivery_2429.
+- case_402 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2430, delivery_2432, delivery_2431.
+- case_404 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2433, delivery_2435, delivery_2434.
+- case_406 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1127, delivery_1128, delivery_1129.
+- case_407 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2235, delivery_2236, delivery_2237.
+- case_408 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1130, delivery_1131, delivery_1132.
+- case_409 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2238, delivery_2239, delivery_2240, ab-test_409.
+- case_411 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_637, delivery_638, delivery_639, ab-test_411.
+- case_412 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_535, delivery_536, delivery_537, delivery_538, ab-test_412.
+- case_413 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2244, delivery_2241, delivery_2242, delivery_2243.
+- case_414 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_801, delivery_803, delivery_802.
+- case_415 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_611, delivery_612, delivery_613, ab-test_415.
+- case_416 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2436, delivery_2437.
+- case_417 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1136, delivery_1137, delivery_1138.
+- case_418 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1139, delivery_1140.
+- case_419 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1702, delivery_1703, delivery_1704.
+- case_421 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1144, delivery_1145.
+- case_422 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1146, delivery_1147.
+- case_423 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1705, delivery_1706.
+- case_424 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_581, delivery_582, delivery_583, ab-test_424.
+- case_425 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2248, delivery_2245, delivery_2246, delivery_2247.
+- case_426 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_765, delivery_767, delivery_766.
+- case_427 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_701, delivery_702, delivery_703, ab-test_427.
+- case_429 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1148, delivery_1149, delivery_1150.
+- case_430 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1713, delivery_1714, delivery_1715.
+- case_431 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1151, delivery_1152, delivery_1153.
+- case_432 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1154, delivery_1155, delivery_1156.
+- case_433 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_715, delivery_716, delivery_717, delivery_718.
+- case_434 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1716, delivery_1717, delivery_1718, delivery_1719.
+- case_435 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2249, delivery_2250, delivery_2251, ab-test_435.
+- case_436 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1720, delivery_1721.
+- case_437 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_690, delivery_691, delivery_692, ab-test_437.
+- case_438 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_602, delivery_603, delivery_604, ab-test_438.
+- case_440 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1160, delivery_1161, delivery_1162.
+- case_441 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1722, delivery_1723, delivery_1724.
+- case_442 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_759, delivery_761, delivery_760.
+- case_443 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1725, delivery_1726.
+- case_444 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1727, delivery_1728, delivery_1729.
+- case_446 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_804, delivery_806, delivery_805.
+- case_447 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1733, delivery_1734, delivery_1735, delivery_1736, delivery_1737, delivery_1738.
+- case_448 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2255, delivery_2252, delivery_2253, delivery_2254.
+- case_449 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_643, delivery_644, delivery_645, delivery_646, ab-test_449.
+- case_450 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1739, delivery_1740, delivery_1741, delivery_1742, delivery_1743, delivery_1744.
+- case_451 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2256, delivery_2257, delivery_2258.
+- case_452 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2259, delivery_2260, delivery_2261.
+- case_453 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1163, delivery_1164, delivery_1165.
+- case_454 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2262, delivery_2263, delivery_2264, ab-test_454.
+- case_455 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2265, delivery_2266, delivery_2267, ab-test_455.
+- case_456 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2268, delivery_2269, delivery_2270, ab-test_456.
+- case_457 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_617, delivery_618, delivery_619, delivery_620, ab-test_457.
+- case_458 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_587, delivery_588, delivery_589, ab-test_458.
+- case_459 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2274, delivery_2271, delivery_2272, delivery_2273.
+- case_460 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1745, delivery_1746, delivery_1747, delivery_1748, delivery_1749, delivery_1750.
+- case_461 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1166, delivery_1167, delivery_1168.
+- case_462 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1751, delivery_1752.
+- case_463 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1753, delivery_1754, delivery_1755.
+- case_464 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1756, delivery_1757, delivery_1758, delivery_1759, delivery_1760, delivery_1761.
+- case_465 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2438, delivery_2440, delivery_2439.
+- case_466 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1169, delivery_1170, delivery_1171.
+- case_467 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1762, delivery_1763.
+- case_468 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1764, delivery_1765.
+- case_469 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2278, delivery_2275, delivery_2276, delivery_2277.
+- case_470 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1172, delivery_1173, delivery_1174.
+- case_471 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_561, delivery_562, delivery_563, ab-test_471.
+- case_472 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1766, delivery_1767, delivery_1768.
+- case_473 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1769, delivery_1770.
+- case_474 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_681, delivery_682, delivery_683, ab-test_474.
+- case_477 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1178, delivery_1179, delivery_1180.
+- case_479 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_675, delivery_676, delivery_677, ab-test_479.
+- case_480 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1773, delivery_1774.
+- case_481 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1184, delivery_1185, delivery_1186.
+- case_482 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1187, delivery_1188, delivery_1189.
+- case_483 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2282, delivery_2279, delivery_2280, delivery_2281.
+- case_484 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1775, delivery_1776, delivery_1777, delivery_1778.
+- case_485 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2286, delivery_2283, delivery_2284, delivery_2285.
+- case_486 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_608, delivery_609, delivery_610, ab-test_486.
+- case_487 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1190, delivery_1191.
+- case_488 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1779, delivery_1780.
+- case_490 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_795, delivery_797, delivery_796.
+- case_491 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1781, delivery_1782, delivery_1783, delivery_1784, delivery_1785, delivery_1786.
+- case_492 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1787, delivery_1788.
+- case_494 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2287, delivery_2288, delivery_2289, delivery_722, delivery_723, delivery_2024, delivery_2290.
+- case_495 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2441, delivery_2442.
+- case_497 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1198, delivery_1199, delivery_1200.
+- case_498 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1201, delivery_1202.
+- case_499 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1792, delivery_1793.
+- case_500 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2443, delivery_2444.
+- case_501 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_605, delivery_606, delivery_607, ab-test_501.
+- case_502 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2294, delivery_2291, delivery_2292, delivery_2293.
+- case_503 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_704, delivery_705, delivery_706, ab-test_503.
+- case_505 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1800, delivery_1801, delivery_1802.
+- case_507 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1206, delivery_1207, delivery_1208.
+- case_510 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1212, delivery_1213, delivery_1214.
+- case_512 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1809, delivery_1810, delivery_1811.
+- case_513 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2295, delivery_2296, delivery_2297.
+- case_514 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1812, delivery_1813.
+- case_515 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2445, delivery_2446.
+- case_516 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2298, delivery_2299, delivery_2300.
+- case_517 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2304, delivery_2301, delivery_2302, delivery_2303.
+- case_518 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1218, delivery_1219, delivery_1220.
+- case_519 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1814, delivery_1815, delivery_1816, delivery_1817.
+- case_520 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1221, delivery_1222, delivery_1223.
+- case_521 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1224, delivery_1225, delivery_1226.
+- case_522 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1227, delivery_1228.
+- case_523 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2447, delivery_2448.
+- case_525 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1229, delivery_1230, delivery_1231.
+- case_526 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1821, delivery_1822, delivery_1823.
+- case_528 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_651, delivery_652, delivery_653, ab-test_528.
+- case_529 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1826, delivery_1827, delivery_1828.
+- case_531 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_663, delivery_664, delivery_665, ab-test_531.
+- case_532 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2449, delivery_2450.
+- case_533 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2451, delivery_2453, delivery_2452.
+- case_534 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2308, delivery_2305, delivery_2306, delivery_2307.
+- case_535 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1235, delivery_1236.
+- case_536 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2309, delivery_2310, delivery_2311, ab-test_536.
+- case_537 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1829, delivery_1830, delivery_1831.
+- case_538 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1832, delivery_1833, delivery_1834, delivery_1835, delivery_1836, delivery_1837.
+- case_539 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_523, delivery_524, delivery_525, ab-test_539.
+- case_541 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_711, delivery_712, delivery_714, delivery_713, ab-test_541.
+- case_542 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1237, delivery_1238, delivery_1239.
+- case_543 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1841, delivery_1842, delivery_1843, delivery_1844, delivery_1845, delivery_1846.
+- case_544 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1847, delivery_1848.
+- case_545 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1240, delivery_1241.
+- case_546 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1849, delivery_1850, delivery_1851.
+- case_547 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1852, delivery_1853, delivery_1854, delivery_1855, delivery_1856, delivery_1857.
+- case_548 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1242, delivery_1243, delivery_1244.
+- case_550 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_529, delivery_530, delivery_531, ab-test_550.
+- case_551 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1248, delivery_1249, delivery_1250.
+- case_552 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1858, delivery_1859, delivery_1860.
+- case_553 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1251, delivery_1252, delivery_1253.
+- case_554 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1254, delivery_1255, delivery_1256.
+- case_555 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1257, delivery_1258.
+- case_556 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1861, delivery_1862, delivery_1863.
+- case_557 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1864, delivery_1865.
+- case_559 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1262, delivery_1263.
+- case_561 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_614, delivery_615, delivery_616, ab-test_561.
+- case_562 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1264, delivery_1265, delivery_1266.
+- case_565 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_693, delivery_694, delivery_695, delivery_696, ab-test_565.
+- case_567 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1873, delivery_1874.
+- case_568 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1270, delivery_1271.
+- case_569 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2454, delivery_2455.
+- case_570 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2312, delivery_2313, delivery_2314.
+- case_571 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1272, delivery_1273, delivery_1274.
+- case_572 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2315, delivery_2316, delivery_2317.
+- case_573 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2321, delivery_2318, delivery_2319, delivery_2320.
+- case_574 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1875, delivery_1876.
+- case_575 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1877, delivery_1878, delivery_1879.
+- case_576 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1880, delivery_1881.
+- case_577 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1275, delivery_1276, delivery_1277.
+- case_578 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1278, delivery_1279, delivery_1280.
+- case_579 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2322, delivery_2323, delivery_2324, ab-test_579.
+- case_580 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1281, delivery_1282, delivery_1283.
+- case_581 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2325, delivery_2326, delivery_2327.
+- case_582 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2331, delivery_2328, delivery_2329, delivery_2330.
+- case_584 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1882, delivery_1883, delivery_1884.
+- case_585 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1885, delivery_1886, delivery_1887.
+- case_586 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1287, delivery_1288, delivery_1289.
+- case_587 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2335, delivery_2332, delivery_2333, delivery_2334.
+- case_588 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2336, delivery_2337, delivery_2338, ab-test_588.
+- case_589 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1888, delivery_1889.
+- case_590 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1290, delivery_1291, delivery_1292.
+- case_591 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1890, delivery_1891, delivery_1892.
+- case_592 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_792, delivery_794, delivery_793.
+- case_593 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1893, delivery_1894, delivery_1895, delivery_1896, delivery_1897, delivery_1898.
+- case_595 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2339, delivery_2340, delivery_2341.
+- case_596 **FLAG**. ab-test_596 assignment dependence requires a subject-level audit. Trace sources: delivery_577, delivery_578, delivery_580, delivery_579, ab-test_596.
+- case_597 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1293, delivery_1294.
+- case_598 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_774, delivery_776, delivery_775.
+- case_599 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2342, delivery_2343, delivery_2344.
+- case_600 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2456, delivery_2458, delivery_2457.
+- case_601 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2345, delivery_2346, delivery_2347, delivery_724, delivery_725, delivery_2218, delivery_2348.
+- case_602 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1905, delivery_1906, delivery_1907, delivery_1908, delivery_1909, delivery_1910.
+- case_603 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1911, delivery_1912, delivery_1913, delivery_1914, delivery_1915, delivery_1916.
+- case_604 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1295, delivery_1296, delivery_1297.
+- case_605 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1917, delivery_1918, delivery_1919.
+- case_606 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2352, delivery_2349, delivery_2350, delivery_2351.
+- case_607 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2356, delivery_2353, delivery_2354, delivery_2355.
+- case_608 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1920, delivery_1921, delivery_1922, delivery_1923, delivery_1924, delivery_1925.
+- case_609 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1298, delivery_1299.
+- case_610 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2357, delivery_2358, delivery_2359.
+- case_611 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1926, delivery_1927, delivery_1928, delivery_1929, delivery_1930, delivery_1931.
+- case_612 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2360, delivery_2361, delivery_2362, ab-test_612.
+- case_613 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_672, delivery_673, delivery_674, ab-test_613.
+- case_614 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2363, delivery_2364, delivery_2365.
+- case_617 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1940, delivery_1941.
+- case_618 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2459, delivery_2461, delivery_2460.
+- case_619 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1300, delivery_1301.
+- case_620 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1942, delivery_1943, delivery_1944.
+- case_621 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1302, delivery_1303.
+- case_622 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1945, delivery_1946.
+- case_624 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1949, delivery_1950, delivery_1951, delivery_1952, delivery_1953, delivery_1954.
+- case_625 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2366, delivery_2367, delivery_2368.
+- case_626 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1304, delivery_1305, delivery_1306.
+- case_627 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2369, delivery_2370, delivery_2371, ab-test_627.
+- case_628 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2462, delivery_2464, delivery_2463.
+- case_629 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1955, delivery_1956.
+- case_631 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2465, delivery_2467, delivery_2466.
+- case_632 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_625, delivery_626, delivery_627, ab-test_632.
+- case_634 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1310, delivery_1311.
+- case_635 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_1312, delivery_1313.
+- case_638 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2468, delivery_2469, delivery_2470, delivery_2471, ab-test_638.
+- case_639 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2472, delivery_2473, delivery_2475, delivery_2474, ab-test_639.
+- case_640 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2476, delivery_2477, delivery_2478, ab-test_640.
+- case_641 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2479, delivery_2480, delivery_2481, ab-test_641.
+- case_642 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2482, delivery_2483, delivery_2484, ab-test_642.
+- case_643 **PASS**. Scope joins, cutoff evidence, metrics and budget checks passed. Trace sources: delivery_2485, delivery_2486, delivery_2487, ab-test_643.

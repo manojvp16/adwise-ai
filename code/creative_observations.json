@@ -1,0 +1,300 @@
+{
+  "media/renault/discover-kangoo-28046608111677272.jpg": {
+    "tag": "generic_kangoo",
+    "detail": "White van still labeled RENAULT KANGOO VAN.",
+    "sha256": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b"
+  },
+  "media/ramp/ai-cost-ownership-2699190287187759.jpg": {
+    "tag": "ownership",
+    "detail": "Headline reads AI costs. Clearer ownership. Subline references team, project or key.",
+    "sha256": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d"
+  },
+  "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg": {
+    "tag": "both_matcha",
+    "detail": "Two matcha cups appear together, including the cup with a green topping.",
+    "sha256": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac"
+  },
+  "media/ramp/ai-spend-visibility-29895819873336825.jpg": {
+    "tag": "provider_model",
+    "detail": "Subline reads Trace changes by provider and model.",
+    "sha256": "a4d3551494c54f0db28d09441429f55cd8dd47d4da786a878d9c89125c7fbd53"
+  },
+  "media/renault/kangoo-electric-test-drive-958576530566999.jpg": {
+    "tag": "electric_trim",
+    "detail": "Upper-left artwork reads RENAULT KANGOO E-TECH ELECTRIC.",
+    "sha256": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae"
+  },
+  "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg": {
+    "tag": "oolong",
+    "detail": "Single featured oolong cup with separate tea texture inset.",
+    "sha256": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578"
+  },
+  "media/postman/api-platform-guide-908447204974668.jpg": {
+    "tag": "general_guide",
+    "detail": "Cover reads API Platform Engineering and omits a Financial Services subtitle.",
+    "sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc"
+  },
+  "media/postman/api-platform-finserv-guide-4126846444292440.jpg": {
+    "tag": "financial_guide",
+    "detail": "Cover explicitly says API Platform Engineering for Financial Services.",
+    "sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24"
+  },
+  "media/ikea/free-kit-family-context-1336231831609815.jpg": {
+    "tag": "anchoring_headline",
+    "detail": "Visible headline reads Anchoring furniture keeps homes safer.",
+    "sha256": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86"
+  },
+  "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg": {
+    "tag": "tilt_demo",
+    "detail": "Person stabilizes a tilted dresser, with no written anchoring safety headline.",
+    "sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929"
+  },
+  "media/apple/android-trade-in-1059952120380116.jpg": {
+    "tag": "dark_device",
+    "detail": "Black front-and-back phone hero.",
+    "sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705"
+  },
+  "media/apple/iphone-trade-in-1446205074020714.jpg": {
+    "tag": "silver_device",
+    "detail": "Silver front-and-back phone render.",
+    "sha256": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291"
+  },
+  "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg": {
+    "tag": "light_upper",
+    "detail": "White upper with a contrasting outlined dark Swoosh.",
+    "sha256": "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643"
+  },
+  "media/nike/air-monarch-work-3422506447952881.jpg": {
+    "tag": "dark_upper",
+    "detail": "Dark upper and dark Swoosh.",
+    "sha256": "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b"
+  },
+  "media/starbucks/scheduled-pickup-1094349916323568.mp4": {
+    "sha256": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+    "windows": {
+      "0:10005": {
+        "tags": [
+          "order_ahead",
+          "pickup_selector"
+        ],
+        "detail": "Order ahead in the app at 3.75s; pickup-time choices at 6.25s."
+      },
+      "0:3900": {
+        "tags": [
+          "order_ahead"
+        ],
+        "detail": "Order ahead in the app appears over a phone at 2.44s and 3.41s."
+      }
+    }
+  },
+  "media/samsung/fold8-quick-share-2640137879781161.mp4": {
+    "sha256": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+    "windows": {
+      "7800:12000": {
+        "tags": [
+          "quick_share"
+        ],
+        "detail": "The Fold8 display is labeled Quick Share at 9.38s and 10.43s."
+      },
+      "0:5200": {
+        "tags": [
+          "samsung_intro"
+        ],
+        "detail": "Samsung presents title overlays the cast on the couch at 0.65s."
+      }
+    }
+  },
+  "media/att/bring-your-phone-video-1001434886017838.mp4": {
+    "sha256": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0",
+    "windows": {
+      "1700:5400": {
+        "tags": [
+          "same_phones"
+        ],
+        "detail": "Same phones. New plan. visible at 2.16s and 3.09s, with no price at those frames."
+      },
+      "7200:11600": {
+        "tags": [
+          "price_four_lines"
+        ],
+        "detail": "Price card shows starting at $25/mo per line and for 4 lines at 8.85s."
+      }
+    }
+  },
+  "media/lovable/tools-that-fit-15s-2671352843267916.mp4": {
+    "sha256": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+    "windows": {
+      "6300:11500": {
+        "tags": [
+          "weekly_schedule"
+        ],
+        "detail": "Populated This week shift schedule at 6.95s through sampled 10.85s."
+      },
+      "0:5200": {
+        "tags": [
+          "group_chat"
+        ],
+        "detail": "At 0.65s, group chat contains shift-coverage messages; the builder prompt appears at 1.95s."
+      }
+    }
+  },
+  "media/jbl/soundgear-sisters-training-1022795287549995.mp4": {
+    "sha256": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+    "windows": {
+      "400:4400": {
+        "tags": [
+          "running_training"
+        ],
+        "detail": "Runner faces the camera outdoors with a 5K training caption visible at 0.90s and 1.90s."
+      },
+      "31700:35800": {
+        "tags": [
+          "side_fit"
+        ],
+        "detail": "Side-on moving wearer at 34.26s shows the blue clip at the ear."
+      }
+    }
+  },
+  "media/github/automate-release-notes-1123269653856922.mp4": {
+    "sha256": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0",
+    "windows": {
+      "2700:6200": {
+        "tags": [
+          "automation_dialog"
+        ],
+        "detail": "Automation setup modal shows trigger fields at 3.14s and 4.01s."
+      },
+      "8700:11600": {
+        "tags": [
+          "generated_highlights"
+        ],
+        "detail": "Generated release-note draft shows Highlights at 10.51s and 11.24s."
+      }
+    }
+  },
+  "media/stripe/get-paid-without-code-956203527035969.mp4": {
+    "sha256": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378",
+    "windows": {
+      "20700:24500": {
+        "tags": [
+          "payment_title"
+        ],
+        "detail": "Purple card reads Start selling in minutes with payment links at 21.18s and 22.13s."
+      }
+    }
+  },
+  "media/stripe/share-a-payment-link-1683921193299585.mp4": {
+    "sha256": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df",
+    "windows": {
+      "21000:25800": {
+        "tags": [
+          "payment_methods"
+        ],
+        "detail": "Example checkout and payment method rows are visible at 22.80s and 24.00s."
+      }
+    }
+  },
+  "media/cursor/review-agent-work-faster-1594766782215046.mp4": {
+    "sha256": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971",
+    "windows": {
+      "0:2900": {
+        "tags": [
+          "green_sweater"
+        ],
+        "detail": "Green-sweater participant in discussion at 0.36s and 1.09s, with laptop outside frame."
+      }
+    }
+  },
+  "media/cursor/demo-first-review-1533986461599660.mp4": {
+    "sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+    "windows": {
+      "0:3000": {
+        "tags": [
+          "open_laptop"
+        ],
+        "detail": "Presenter is directly behind an open laptop at 0.38s and 1.13s."
+      }
+    }
+  },
+  "media/hersheys/creme-bars-15s-1419606686685883.mp4": {
+    "sha256": "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299",
+    "windows": {
+      "0:3100": {
+        "tags": [
+          "train_rider"
+        ],
+        "detail": "Train rider is visibly holding and eating the bar at 0.39s and 1.16s."
+      }
+    }
+  },
+  "media/hersheys/creme-bars-6s-1071196952278470.mp4": {
+    "sha256": "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f",
+    "windows": {
+      "0:3100": {
+        "tags": [
+          "salted_wrapper"
+        ],
+        "detail": "Pack shot at 0.39s visibly reads Salted Caramel Creme."
+      }
+    }
+  },
+  "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4": {
+    "sha256": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f",
+    "windows": {
+      "0:6059": {
+        "tags": [
+          "postal_booth"
+        ],
+        "detail": "Postal Service sign and presenter-held purple gift board are simultaneously visible at 2.27s and 3.79s."
+      }
+    }
+  },
+  "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4": {
+    "sha256": "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824",
+    "windows": {
+      "0:10005": {
+        "tags": [
+          "animated_santa"
+        ],
+        "detail": "The opening and subsequent samples show a graphic gift message and animated Santa, without the physical booth or presenter."
+      }
+    }
+  },
+  "media/amazon/grocery-fiber-staples-1651592216504856.mp4": {
+    "sha256": "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d",
+    "windows": {
+      "4900:10500": {
+        "tags": [
+          "solo_counter"
+        ],
+        "detail": "Solo kitchen-counter sequence at 5.60s and 7.00s, without a shared meal table."
+      }
+    }
+  },
+  "media/amazon/grocery-feeding-a-household-1075967455322605.mp4": {
+    "sha256": "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce",
+    "windows": {
+      "4900:10500": {
+        "tags": [
+          "shared_table"
+        ],
+        "detail": "At 5.60s and 7.00s a family is together at the table with the meal visible."
+      }
+    }
+  },
+  "media/amul/nashik-scooping-parlour-1931441694681199.jpg": {
+    "sha256": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+    "tag": "alternate_address_footer",
+    "detail": "The storefront and headline are above the Sambhajinagar address footer. A top 76% crop ends before the address."
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg": {
+    "sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "tag": "red_case_in_hand",
+    "detail": "A hand holds a dark-red case with the camera cutout clearly visible."
+  },
+  "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg": {
+    "sha256": "a2c0f2e9db3a343a229702acd63eec41c26b1064ea705d48218886d8cbf7944f",
+    "tag": "test_drive_example",
+    "detail": "Three-quarter vehicle hero with a prominent BOOK A 72HR TEST DRIVE headline."
+  }
+}

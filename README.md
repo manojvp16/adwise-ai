@@ -12,6 +12,8 @@ Read [`problem_statement.md`](./problem_statement.md) for the complete challenge
 
 ---
 
+The local implementation and reproducible run instructions are in [the AdWise solution README](code/README.md). The [audit report](code/evaluation/audit_summary.md) documents the measured corrections and remaining evidence limits.
+
 ## Quick Start
 
 Clone the repository and open it at the root.
